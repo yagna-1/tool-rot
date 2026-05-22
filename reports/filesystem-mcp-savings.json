@@ -1,0 +1,63 @@
+{
+  "scenario": "tools/list schema payload estimate for one turn",
+  "token_estimator": "len(minified_json) // 4",
+  "mcp_server": "@modelcontextprotocol/server-filesystem",
+  "direct_mcp": {
+    "tools_returned": 14,
+    "estimated_schema_tokens": 2644,
+    "tool_names": [
+      "read_file",
+      "read_text_file",
+      "read_media_file",
+      "read_multiple_files",
+      "write_file",
+      "edit_file",
+      "create_directory",
+      "list_directory",
+      "list_directory_with_sizes",
+      "directory_tree",
+      "move_file",
+      "search_files",
+      "get_file_info",
+      "list_allowed_directories"
+    ]
+  },
+  "schema_slimming_only_all_tools": {
+    "tools_returned": 14,
+    "estimated_schema_tokens": 2441,
+    "token_reduction_vs_direct_pct": 7.7
+  },
+  "tool_rot": {
+    "tools_returned": 3,
+    "estimated_schema_tokens": 550,
+    "tool_names": [
+      "filesystem.read_file",
+      "filesystem.read_text_file",
+      "filesystem.list_directory"
+    ]
+  },
+  "savings": {
+    "tokens_saved_vs_direct_mcp": 2094,
+    "token_reduction_vs_direct_mcp_pct": 79.2,
+    "tokens_saved_vs_slimming_only": 1891,
+    "token_reduction_vs_slimming_only_pct": 77.5
+  },
+  "smoke_call": {
+    "direct_tool": "read_file",
+    "tool_rot_tool": "filesystem.read_file",
+    "direct_result_preview": [
+      "hello from filesystem MCP\n"
+    ],
+    "tool_rot_result_preview": [
+      "hello from filesystem MCP\n"
+    ]
+  },
+  "mcp_server_version": "2026.1.14",
+  "tool_rot_config": {
+    "k": 2,
+    "always_inject": [
+      "filesystem.read_file",
+      "filesystem.list_directory"
+    ]
+  }
+}

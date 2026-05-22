@@ -1,0 +1,39 @@
+[proxy]
+transport = "stdio"
+port = 4747
+context_api_port = 4748
+k = 3
+max_k = 8
+auto_tune_k = false
+always_inject = [
+  "filesystem.read_file",
+  "filesystem.list_directory",
+]
+
+[routing]
+embedder = "all-MiniLM-L6-v2"
+index_type = "flat"
+ranking_mode = "hybrid"
+cache_dir = ".tool-rot"
+
+[logging]
+session_log = ".tool-rot/session.jsonl"
+verbose = false
+log_query_preview = false
+
+[[server]]
+name = "filesystem"
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-filesystem", "."]
+
+[[server]]
+name = "github"
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-github"]
+env = { GITHUB_TOKEN = "${GITHUB_TOKEN}" }
+
+[[server]]
+name = "slack"
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-slack"]
+env = { SLACK_BOT_TOKEN = "${SLACK_BOT_TOKEN}" }

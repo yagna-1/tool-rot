@@ -1,0 +1,60 @@
+{
+  "scenario": "tools/list schema payload estimate for one turn",
+  "token_estimator": "len(minified_json) // 4",
+  "mcp_server": "@modelcontextprotocol/server-everything",
+  "direct_mcp": {
+    "tools_returned": 13,
+    "estimated_schema_tokens": 1451,
+    "tool_names": [
+      "echo",
+      "get-annotated-message",
+      "get-env",
+      "get-resource-links",
+      "get-resource-reference",
+      "get-structured-content",
+      "get-sum",
+      "get-tiny-image",
+      "gzip-file-as-resource",
+      "toggle-simulated-logging",
+      "toggle-subscriber-updates",
+      "trigger-long-running-operation",
+      "simulate-research-query"
+    ]
+  },
+  "schema_slimming_only_all_tools": {
+    "tools_returned": 13,
+    "estimated_schema_tokens": 1219,
+    "token_reduction_vs_direct_pct": 16.0
+  },
+  "tool_rot": {
+    "tools_returned": 2,
+    "estimated_schema_tokens": 184,
+    "tool_names": [
+      "everything.echo",
+      "everything.get-annotated-message"
+    ]
+  },
+  "savings": {
+    "tokens_saved_vs_direct_mcp": 1267,
+    "token_reduction_vs_direct_mcp_pct": 87.3,
+    "tokens_saved_vs_slimming_only": 1035,
+    "token_reduction_vs_slimming_only_pct": 84.9
+  },
+  "smoke_call": {
+    "direct_tool": "echo",
+    "tool_rot_tool": "everything.echo",
+    "direct_result_preview": [
+      "Echo: hello"
+    ],
+    "tool_rot_result_preview": [
+      "Echo: hello"
+    ]
+  },
+  "mcp_server_version": "2026.1.26",
+  "tool_rot_config": {
+    "k": 2,
+    "always_inject": [
+      "everything.echo"
+    ]
+  }
+}

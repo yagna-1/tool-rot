@@ -1,0 +1,15 @@
+.pytest_cache/
+.cursor/
+.tool-rot/
+.tool-rot-smoke/
+.venv/
+__pycache__/
+*.egg-info/
+*.py[cod]
+build/
+dist/
+htmlcov/
+.coverage
+.DS_Store
+.pypi-token
+AGENTS.md

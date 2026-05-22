@@ -1,0 +1,89 @@
+{
+  "scenario": "tools/list schema payload estimate for one turn",
+  "token_estimator": "len(minified_json) // 4",
+  "mcp_server": "combined official MCP stack",
+  "direct_mcp": {
+    "tools_returned": 37,
+    "estimated_schema_tokens": 7590,
+    "tool_names": [
+      "filesystem.read_file",
+      "filesystem.read_text_file",
+      "filesystem.read_media_file",
+      "filesystem.read_multiple_files",
+      "filesystem.write_file",
+      "filesystem.edit_file",
+      "filesystem.create_directory",
+      "filesystem.list_directory",
+      "filesystem.list_directory_with_sizes",
+      "filesystem.directory_tree",
+      "filesystem.move_file",
+      "filesystem.search_files",
+      "filesystem.get_file_info",
+      "filesystem.list_allowed_directories",
+      "memory.create_entities",
+      "memory.create_relations",
+      "memory.add_observations",
+      "memory.delete_entities",
+      "memory.delete_observations",
+      "memory.delete_relations",
+      "memory.read_graph",
+      "memory.search_nodes",
+      "memory.open_nodes",
+      "sequential.sequentialthinking",
+      "everything.echo",
+      "everything.get-annotated-message",
+      "everything.get-env",
+      "everything.get-resource-links",
+      "everything.get-resource-reference",
+      "everything.get-structured-content",
+      "everything.get-sum",
+      "everything.get-tiny-image",
+      "everything.gzip-file-as-resource",
+      "everything.toggle-simulated-logging",
+      "everything.toggle-subscriber-updates",
+      "everything.trigger-long-running-operation",
+      "everything.simulate-research-query"
+    ]
+  },
+  "schema_slimming_only_all_tools": {
+    "tools_returned": 37,
+    "estimated_schema_tokens": 7031,
+    "token_reduction_vs_direct_pct": 7.4
+  },
+  "tool_rot": {
+    "tools_returned": 7,
+    "estimated_schema_tokens": 2154,
+    "tool_names": [
+      "filesystem.read_file",
+      "filesystem.read_text_file",
+      "filesystem.read_media_file",
+      "filesystem.list_directory",
+      "memory.create_entities",
+      "sequential.sequentialthinking",
+      "everything.echo"
+    ]
+  },
+  "savings": {
+    "tokens_saved_vs_direct_mcp": 5436,
+    "token_reduction_vs_direct_mcp_pct": 71.6,
+    "tokens_saved_vs_slimming_only": 4877,
+    "token_reduction_vs_slimming_only_pct": 69.4
+  },
+  "smoke_call": null,
+  "mcp_servers": [
+    "@modelcontextprotocol/server-filesystem",
+    "@modelcontextprotocol/server-memory",
+    "@modelcontextprotocol/server-sequential-thinking",
+    "@modelcontextprotocol/server-everything"
+  ],
+  "tool_rot_config": {
+    "k": 3,
+    "always_inject": [
+      "filesystem.read_file",
+      "filesystem.list_directory",
+      "memory.create_entities",
+      "sequential.sequentialthinking",
+      "everything.echo"
+    ]
+  }
+}

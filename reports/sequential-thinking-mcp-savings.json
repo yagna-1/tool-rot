@@ -1,0 +1,47 @@
+{
+  "scenario": "tools/list schema payload estimate for one turn",
+  "token_estimator": "len(minified_json) // 4",
+  "mcp_server": "@modelcontextprotocol/server-sequential-thinking",
+  "direct_mcp": {
+    "tools_returned": 1,
+    "estimated_schema_tokens": 1107,
+    "tool_names": [
+      "sequentialthinking"
+    ]
+  },
+  "schema_slimming_only_all_tools": {
+    "tools_returned": 1,
+    "estimated_schema_tokens": 1094,
+    "token_reduction_vs_direct_pct": 1.2
+  },
+  "tool_rot": {
+    "tools_returned": 1,
+    "estimated_schema_tokens": 1097,
+    "tool_names": [
+      "sequential.sequentialthinking"
+    ]
+  },
+  "savings": {
+    "tokens_saved_vs_direct_mcp": 10,
+    "token_reduction_vs_direct_mcp_pct": 0.9,
+    "tokens_saved_vs_slimming_only": -3,
+    "token_reduction_vs_slimming_only_pct": -0.3
+  },
+  "smoke_call": {
+    "direct_tool": "sequentialthinking",
+    "tool_rot_tool": "sequential.sequentialthinking",
+    "direct_result_preview": [
+      "{\n  \"thoughtNumber\": 1,\n  \"totalThoughts\": 1,\n  \"nextThoughtNeeded\": false,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 1\n}"
+    ],
+    "tool_rot_result_preview": [
+      "{\n  \"thoughtNumber\": 1,\n  \"totalThoughts\": 1,\n  \"nextThoughtNeeded\": false,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 1\n}"
+    ]
+  },
+  "mcp_server_version": "2025.12.18",
+  "tool_rot_config": {
+    "k": 2,
+    "always_inject": [
+      "sequential.sequentialthinking"
+    ]
+  }
+}

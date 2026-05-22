@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-rot"
+dynamic = ["version"]
+description = "Semantic tool routing for MCP. Stop injecting all schemas. Inject only what matters."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "tool-rot contributors" }]
+requires-python = ">=3.10,<3.13"
+keywords = ["mcp", "llm", "agents", "tools", "routing", "claude"]
+license-files = ["LICENSE"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+]
+
+dependencies = [
+    "mcp>=1.0.0",
+    "faiss-cpu>=1.7.0",
+    "onnxruntime>=1.16.0",
+    "tokenizers>=0.15.0",
+    "httpx>=0.25.0",
+    "aiohttp>=3.9.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "anyio>=4.0.0",
+    "numpy>=1.24.0",
+    "scikit-learn>=1.3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=1.2",
+    "pytest>=7.0",
+    "pytest-asyncio>=0.23",
+    "twine>=5.0",
+]
+sse = [
+    "starlette>=0.37.0",
+    "uvicorn>=0.29.0",
+]
+
+[project.scripts]
+tool-rot = "tool_rot.cli:main"
+tool-rot-hook = "tool_rot.hook:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tool_rot*"]
+
+[tool.setuptools.package-data]
+tool_rot = ["py.typed", "fixtures/*.json", "fixtures/*.jsonl"]
+
+[tool.setuptools.dynamic]
+version = { attr = "tool_rot._version.__version__" }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

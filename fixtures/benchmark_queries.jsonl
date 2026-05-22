@@ -1,0 +1,100 @@
+{"query": "create a pull request for my feature branch", "correct_tool": "create_pull_request"}
+{"query": "summarize this Jira ticket PROJ-123", "correct_tool": "get_ticket"}
+{"query": "what meetings do I have tomorrow", "correct_tool": "list_events"}
+{"query": "post this summary to #eng-updates channel", "correct_tool": "post_message"}
+{"query": "read the contents of config.yaml", "correct_tool": "read_file"}
+{"query": "run a SQL query to find all active users", "correct_tool": "query"}
+{"query": "get the list of open GitHub issues", "correct_tool": "list_issues"}
+{"query": "search Slack for messages about the deployment", "correct_tool": "search_messages"}
+{"query": "create a new calendar event for the team standup", "correct_tool": "create_event"}
+{"query": "write the updated config to disk", "correct_tool": "write_file"}
+{"query": "insert new user record into the database", "correct_tool": "insert"}
+{"query": "list all repositories in the org", "correct_tool": "list_repositories"}
+{"query": "create a new Jira issue for the bug report", "correct_tool": "create_ticket"}
+{"query": "invite the team to the #product-launch Slack channel", "correct_tool": "invite_to_channel"}
+{"query": "find free time slots for a 1-hour meeting with Alice and Bob", "correct_tool": "find_free_slots"}
+{"query": "list all files in the src directory", "correct_tool": "list_directory"}
+{"query": "get the GitHub Actions workflow run status", "correct_tool": "get_workflow_runs"}
+{"query": "add a comment to Jira ticket ENG-456", "correct_tool": "add_comment_jira"}
+{"query": "show me the database table schema for users", "correct_tool": "schema_info"}
+{"query": "create a new branch called feature/auth-refactor", "correct_tool": "create_branch"}
+{"query": "send a message to the team on Slack about the release", "correct_tool": "post_message"}
+{"query": "what is on my calendar this week", "correct_tool": "list_events"}
+{"query": "show me the recent commits on the main branch", "correct_tool": "list_commits"}
+{"query": "move the Jira ticket to In Progress", "correct_tool": "transition_ticket"}
+{"query": "get all public Slack channels in the workspace", "correct_tool": "list_channels"}
+{"query": "explain the slow query performance", "correct_tool": "explain_query"}
+{"query": "merge the pull request number 42", "correct_tool": "merge_pull_request"}
+{"query": "accept the meeting invite for tomorrow's all-hands", "correct_tool": "accept_event"}
+{"query": "search GitHub code for the authentication function", "correct_tool": "search_code"}
+{"query": "create a new directory for the project", "correct_tool": "create_directory"}
+{"query": "assign this Jira ticket to Sarah", "correct_tool": "assign_ticket"}
+{"query": "get the details of the GitHub repository", "correct_tool": "get_repository"}
+{"query": "update the calendar event to a new time", "correct_tool": "update_event"}
+{"query": "list all tables in the production database", "correct_tool": "list_tables"}
+{"query": "create a new Slack channel for the project", "correct_tool": "create_channel"}
+{"query": "get the file from the GitHub repository", "correct_tool": "get_file_contents"}
+{"query": "run the database migration script", "correct_tool": "execute_migration"}
+{"query": "delete the temporary config file", "correct_tool": "delete_file"}
+{"query": "get profile info for this Slack user", "correct_tool": "get_user_info"}
+{"query": "search Jira for all open bugs assigned to me", "correct_tool": "search_issues"}
+{"query": "cancel the meeting on Friday", "correct_tool": "delete_event"}
+{"query": "get the Jira sprint details for sprint 24", "correct_tool": "get_sprint"}
+{"query": "move a file to the archive folder", "correct_tool": "move_file"}
+{"query": "add a comment to the pull request review", "correct_tool": "add_comment"}
+{"query": "get my list of accessible calendars", "correct_tool": "list_calendars"}
+{"query": "update the rows in the orders table", "correct_tool": "update_rows"}
+{"query": "search for files matching *.py in the project", "correct_tool": "search_files"}
+{"query": "get the Jira project metadata for BACKEND", "correct_tool": "get_project"}
+{"query": "create a new database table for sessions", "correct_tool": "create_table"}
+{"query": "get file size and modification date", "correct_tool": "get_file_info"}
+{"query": "list open pull requests on the main repo", "correct_tool": "list_pull_requests"}
+{"query": "update the Jira ticket description and priority", "correct_tool": "update_ticket"}
+{"query": "get recent messages from the #backend Slack channel", "correct_tool": "get_channel_history"}
+{"query": "create a GitHub issue for the memory leak bug", "correct_tool": "create_issue"}
+{"query": "get details of calendar event id abc123", "correct_tool": "get_event"}
+{"query": "read the package.json to see current dependencies", "correct_tool": "read_file"}
+{"query": "how many users signed up this month, run the query", "correct_tool": "query"}
+{"query": "push notification to the #alerts channel", "correct_tool": "post_message"}
+{"query": "check what pull requests are open for review", "correct_tool": "list_pull_requests"}
+{"query": "find the authentication code on GitHub", "correct_tool": "search_code"}
+{"query": "schedule a 30-minute sync with the team", "correct_tool": "create_event"}
+{"query": "write test results to output.json", "correct_tool": "write_file"}
+{"query": "run a query to count records in the events table", "correct_tool": "query"}
+{"query": "get all my open Jira tasks", "correct_tool": "search_issues"}
+{"query": "notify the team on Slack that the deploy succeeded", "correct_tool": "post_message"}
+{"query": "list all the files in the config directory", "correct_tool": "list_directory"}
+{"query": "create PR from my hotfix branch to main", "correct_tool": "create_pull_request"}
+{"query": "get the issue details for GitHub issue 88", "correct_tool": "get_issue"}
+{"query": "find when everyone is free for a meeting next week", "correct_tool": "find_free_slots"}
+{"query": "what tables exist in the database", "correct_tool": "list_tables"}
+{"query": "get the Slack messages in #incidents from today", "correct_tool": "get_channel_history"}
+{"query": "create a new feature branch off main", "correct_tool": "create_branch"}
+{"query": "add a note to the Jira bug ticket", "correct_tool": "add_comment_jira"}
+{"query": "reschedule tomorrow's meeting to 3pm", "correct_tool": "update_event"}
+{"query": "look at the repo's README file", "correct_tool": "get_file_contents"}
+{"query": "insert the new product records into the catalog table", "correct_tool": "insert"}
+{"query": "check the GitHub Actions CI status for my PR", "correct_tool": "get_workflow_runs"}
+{"query": "read the .env file to check environment variables", "correct_tool": "read_file"}
+{"query": "post the standup update to Slack", "correct_tool": "post_message"}
+{"query": "search Jira for tickets in the current sprint", "correct_tool": "search_issues"}
+{"query": "squash merge the feature PR", "correct_tool": "merge_pull_request"}
+{"query": "create the uploads directory if it doesn't exist", "correct_tool": "create_directory"}
+{"query": "accept the calendar invite from the client", "correct_tool": "accept_event"}
+{"query": "get the schema of the transactions table", "correct_tool": "schema_info"}
+{"query": "update the Jira task assignee to John", "correct_tool": "assign_ticket"}
+{"query": "search GitHub for usages of deprecated function", "correct_tool": "search_code"}
+{"query": "cancel the Friday sprint review meeting", "correct_tool": "delete_event"}
+{"query": "move ticket ENG-99 to Done", "correct_tool": "transition_ticket"}
+{"query": "list all my GitHub repos", "correct_tool": "list_repositories"}
+{"query": "show the query plan for this slow SQL", "correct_tool": "explain_query"}
+{"query": "get details about the acme-api GitHub repository", "correct_tool": "get_repository"}
+{"query": "run the database migration for adding the new column", "correct_tool": "execute_migration"}
+{"query": "delete the old backup file", "correct_tool": "delete_file"}
+{"query": "get info about this Slack user's profile", "correct_tool": "get_user_info"}
+{"query": "list all issues labeled bug on the frontend repo", "correct_tool": "list_issues"}
+{"query": "get the current sprint info for the team", "correct_tool": "get_sprint"}
+{"query": "what calendars do I have access to", "correct_tool": "list_calendars"}
+{"query": "rename the old config file to config.backup", "correct_tool": "move_file"}
+{"query": "show recent messages in the engineering Slack channel", "correct_tool": "get_channel_history"}
+{"query": "get the pull request details for PR number 55", "correct_tool": "list_pull_requests"}

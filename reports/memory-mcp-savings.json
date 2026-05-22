@@ -1,0 +1,56 @@
+{
+  "scenario": "tools/list schema payload estimate for one turn",
+  "token_estimator": "len(minified_json) // 4",
+  "mcp_server": "@modelcontextprotocol/server-memory",
+  "direct_mcp": {
+    "tools_returned": 9,
+    "estimated_schema_tokens": 2300,
+    "tool_names": [
+      "create_entities",
+      "create_relations",
+      "add_observations",
+      "delete_entities",
+      "delete_observations",
+      "delete_relations",
+      "read_graph",
+      "search_nodes",
+      "open_nodes"
+    ]
+  },
+  "schema_slimming_only_all_tools": {
+    "tools_returned": 9,
+    "estimated_schema_tokens": 2183,
+    "token_reduction_vs_direct_pct": 5.1
+  },
+  "tool_rot": {
+    "tools_returned": 2,
+    "estimated_schema_tokens": 564,
+    "tool_names": [
+      "memory.create_entities",
+      "memory.create_relations"
+    ]
+  },
+  "savings": {
+    "tokens_saved_vs_direct_mcp": 1736,
+    "token_reduction_vs_direct_mcp_pct": 75.5,
+    "tokens_saved_vs_slimming_only": 1619,
+    "token_reduction_vs_slimming_only_pct": 74.2
+  },
+  "smoke_call": {
+    "direct_tool": "create_entities",
+    "tool_rot_tool": "memory.create_entities",
+    "direct_result_preview": [
+      "[\n  {\n    \"name\": \"tool-rot\",\n    \"entityType\": \"project\",\n    \"observations\": [\n      \"routes MCP tools\"\n    ]\n  }\n]"
+    ],
+    "tool_rot_result_preview": [
+      "[]"
+    ]
+  },
+  "mcp_server_version": "2026.1.26",
+  "tool_rot_config": {
+    "k": 2,
+    "always_inject": [
+      "memory.create_entities"
+    ]
+  }
+}
