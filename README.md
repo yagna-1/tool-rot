@@ -1,7 +1,7 @@
 # tool-rot
 
 <p align="center">
-  <img src="assets/tool-rot-logo.svg" alt="tool-rot logo" width="220">
+  <img src="assets/tool-rot-logo.svg" alt="tool-rot logo" width="560">
 </p>
 
 **Semantic tool routing for MCP. Keep every tool callable. Stop sending every schema.**
